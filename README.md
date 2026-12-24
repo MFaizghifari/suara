@@ -54,3 +54,7 @@ Most settings are in the menu. The rest live in `~/.suara/config.json`, created 
 | `prompt` | Sample text that biases Whisper towards your vocabulary |
 | `replacements` | `{"what Whisper hears": "what you want typed"}` |
 | `screen_trigger` | Words that start the screen assistant |
+
+## License
+
+[MIT](LICENSE)
